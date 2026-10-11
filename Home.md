@@ -24,7 +24,7 @@ Every group starts thin and adds a level only when its trigger fires. Each level
 
 **[[Conventions]] are how we work.** Repo and code conventions come first: folder layout, test tags, the rulebook agents read before anything else. Ways-of-working conventions follow as the team grows: the ground rules, what wins when documents disagree, how slow truth stays true. Conventions evolve with team complexity and as we learn.
 
-**[[Concepts]] are what things are.** A shared vocabulary is the whole of it at first. A taxonomy sorts the vocabulary into closed lists. An ontology adds entities, states and rules for the concepts that agents and people across disciplines get wrong. A value stream composes those states into the order value moves through the domain. Fidelity goes up only as far as the domain demands.
+**[[Concepts]] are what things are.** A shared vocabulary is the whole of it at first. A taxonomy sorts the vocabulary into closed lists. An ontology adds entities, states and rules for the concepts that agents and people across disciplines get wrong. A value stream composes those states into the order value moves through the domain. Fidelity goes up only as far as the domain demands. To draft these from the documents you already have, try [Ontology Workbench](https://github.com/dutchdutchdutch/ontology-workbench).
 
 **[[Scope]] is what the product does.** It starts with a list of scenarios, plainer than stories or epics. Decisions log the choices that follow from the conventions, the concepts and the scenarios. A PRD adds context when the scenarios alone leave "why" debates open. Intents record what each release took in and left out. Design and content give the most specific guidance of all: the pixels and the words on them.
 

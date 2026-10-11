@@ -61,6 +61,10 @@ The stream changes on a one-to-three-year cadence, so it is kept true by attesta
 
 Triggers: scenarios accumulate but nobody can say how they compose. "What happens between X and Y" keeps recurring. A human handoff is invisible to the people building around it.
 
+## Drafting this group from what you already have
+
+Most teams already hold their concepts. They are just scattered across PRDs, tickets, pull requests and database schemas. [Ontology Workbench](https://github.com/dutchdutchdutch/ontology-workbench) is a Claude Code workflow that reads those sources and drafts the vocabulary (it calls it a glossary), the ontology and value-stream maps from them. Its output is a working draft: the owners below still confirm it before it counts as truth.
+
 ## Who edits this group
 
 Business owners and domain experts own the vocabulary and the value stream. "That's not what we call it" and "there's a whole stage missing" are the corrections that pay off most. Devs own the ontology and taxonomy, and generate schema, types and model tests from them. Nobody hand-copies any of it into a second place.
